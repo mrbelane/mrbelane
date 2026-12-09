@@ -10,7 +10,3 @@ During my years, I have been mainly dealing with:
 - REST APIs, MySQL & Docker
 
 <hr/>
-
-📫 You can find me on:
-
-[Telegram](https://t.me/MBelane) / [Website](https://mrbelane.github.io) / [Email](mailto:masoudmokhtari3232@gmail.com)
