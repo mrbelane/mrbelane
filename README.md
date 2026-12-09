@@ -9,4 +9,4 @@ During my years, I have been mainly dealing with:
 - PHP & Symfony
 - REST APIs, MySQL & Docker
 
-<hr/>
+Always curious, always learning. 🚀
